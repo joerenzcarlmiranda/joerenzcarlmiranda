@@ -79,6 +79,11 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=joerenzcarlmiranda&hide_border=true&background=0d1117&stroke=ef4444&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=ffffff&sideNums=ffffff" alt="Streak Stats" />
 </div>
 
+<div align="center" style="margin-top: 15px;">
+  <!-- Custom Curved Crimson Line Graph Section -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joerenzcarlmiranda&bg_color=0d1117&color=ef4444&line=ef4444&point=ffffff&area=true&area_color=ef4444&hide_border=true" width="100%" style="max-width: 820px;" alt="Joerenz's Contribution Graph" />
+</div>
+
 ---
 
 <div align="center">
